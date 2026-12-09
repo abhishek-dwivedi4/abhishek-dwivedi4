@@ -26,15 +26,34 @@
 
 ---
 
-### 🚀 Featured Projects
+### 📦 Repositories & Clickable Web / Code Links
 
-| Project | Highlights | Tech |
-| :--- | :--- | :--- |
-| **[Smart Entry (NEXA-GUARD)](https://github.com/abhishek-dwivedi4?tab=repositories)** | Hostel entry/exit, outpass, QR gate verification & warden dashboard | `Python` `Flask` `PostgreSQL` |
-| **[Apna Khet](https://github.com/abhishek-dwivedi4?tab=repositories)** | Crop disease detection, weather alerts & farmer marketplace | `TensorFlow.js` `JS` `Web` |
-| **[CartConnect](https://github.com/abhishek-dwivedi4?tab=repositories)** | Market Basket Analysis using Apriori on 38K+ grocery rows | `IBM SPSS` `Data Mining` |
-| **[Sales & HR Dashboards](https://github.com/abhishek-dwivedi4?tab=repositories)** | Interactive KPI, attrition & revenue analytics dashboards | `Power BI` `Excel` `SQL` |
-| **[SevaConnect](https://github.com/abhishek-dwivedi4?tab=repositories)** | Multi-role local service marketplace (Customer, Worker, Admin) | `Apps Script` `HTML/JS` |
+<div align="center">
+
+<img src="./assets/repos.svg" width="100%" alt="Animated Repositories Showcase"/>
+
+</div>
+
+<br/>
+
+| # | Repository (Click to Open Repo) | Live Web (GitHub Pages) | Type / Focus |
+| :-: | :--- | :--- | :--- |
+| 01 | **[Portfolio](https://github.com/abhishek-dwivedi4/Portfolio)**[cite: 6] | [Open Live Web](https://abhishek-dwivedi4.github.io/Portfolio/)[cite: 6] | HTML • Frontend Web[cite: 6] |
+| 02 | **[hospital-dashboard](https://github.com/abhishek-dwivedi4/hospital-dashboard)**[cite: 6] | [Open Live Web](https://abhishek-dwivedi4.github.io/hospital-dashboard/)[cite: 6] | HTML • Dashboard UI[cite: 6] |
+| 03 | **[superstore-sales-dashboard](https://github.com/abhishek-dwivedi4/superstore-sales-dashboard)**[cite: 6] | [Open Live Web](https://abhishek-dwivedi4.github.io/superstore-sales-dashboard/)[cite: 6] | HTML • Sales Dashboard[cite: 6] |
+| 04 | **[smart-entry-portal-v2](https://github.com/abhishek-dwivedi4/smart-entry-portal-v2)**[cite: 6] | [Open Live Web](https://abhishek-dwivedi4.github.io/smart-entry-portal-v2/)[cite: 6] | Smart Entry Web Portal[cite: 6] |
+| 05 | **[apna-khet-portal](https://github.com/abhishek-dwivedi4/apna-khet-portal)**[cite: 6] | [Open Live Web](https://abhishek-dwivedi4.github.io/apna-khet-portal/)[cite: 6] | Agri Portal • AI • Web[cite: 6] |
+| 06 | **[CartConnect-Market-Basket-Analysis](https://github.com/abhishek-dwivedi4/CartConnect-Market-Basket-Analysis)**[cite: 7] | [View Repository](https://github.com/abhishek-dwivedi4/CartConnect-Market-Basket-Analysis)[cite: 7] | IBM SPSS • Apriori[cite: 7] |
+| 07 | **[SmartEntry-Public](https://github.com/abhishek-dwivedi4/SmartEntry-Public)**[cite: 7] | [Open Live Web](https://abhishek-dwivedi4.github.io/SmartEntry-Public/)[cite: 7] | HTML • Smart Entry[cite: 7] |
+| 08 | **[sales-analytics-dashboard](https://github.com/abhishek-dwivedi4/sales-analytics-dashboard)**[cite: 7] | [Open Live Web](https://abhishek-dwivedi4.github.io/sales-analytics-dashboard/)[cite: 7] | HTML • Analytics[cite: 7] |
+| 09 | **[sales-analytics-dashboard-frontend](https://github.com/abhishek-dwivedi4/sales-analytics-dashboard-frontend)**[cite: 7] | [Open Live Web](https://abhishek-dwivedi4.github.io/sales-analytics-dashboard-frontend/)[cite: 7] | HTML • Frontend UI[cite: 7] |
+| 10 | **[HR-Analytics-Dashboard-](https://github.com/abhishek-dwivedi4/HR-Analytics-Dashboard-)**[cite: 8] | [View Repository](https://github.com/abhishek-dwivedi4/HR-Analytics-Dashboard-)[cite: 8] | Excel • HR Analytics[cite: 8] |
+| 11 | **[House-Price-Prediction](https://github.com/abhishek-dwivedi4/House-Price-Prediction)**[cite: 8] | [View Repository](https://github.com/abhishek-dwivedi4/House-Price-Prediction)[cite: 8] | Jupyter Notebook • ML[cite: 8] |
+| 12 | **[Birthday_website](https://github.com/abhishek-dwivedi4/Birthday_website)**[cite: 8, 9] | [Open Live Web](https://abhishek-dwivedi4.github.io/Birthday_website/)[cite: 8, 9] | HTML • Web Design[cite: 8, 9] |
+| 13 | **[Data-Science](https://github.com/abhishek-dwivedi4/Data-Science)**[cite: 8, 9] | [View Repository](https://github.com/abhishek-dwivedi4/Data-Science)[cite: 8, 9] | Data Science • Cloud[cite: 8, 9] |
+| 14 | **[Descriptive-Analytics-DA](https://github.com/abhishek-dwivedi4/Descriptive-Analytics-DA)**[cite: 9] | [View Repository](https://github.com/abhishek-dwivedi4/Descriptive-Analytics-DA)[cite: 9] | Data Analytics • EDA[cite: 9] |
+| 15 | **[No_sql](https://github.com/abhishek-dwivedi4/No_sql)**[cite: 9] | [View Repository](https://github.com/abhishek-dwivedi4/No_sql)[cite: 9] | NoSQL • Database[cite: 9] |
+| 16 | **[abhishek-dwivedi4](https://github.com/abhishek-dwivedi4/abhishek-dwivedi4)**[cite: 6] | [Profile Overview](https://github.com/abhishek-dwivedi4) | Profile README • SVG |
 
 ---
 
@@ -46,12 +65,12 @@
 | 🥇 **Academics** | **9.02 CGPA** | BCA (Data Science & AI), BBDU Lucknow |
 | 🚀 **Hackathons & Events** | IIT Patna Celesta Hack-a-Skill & Viksit Bharat YLD Essay Round | National & inter-college tech participation |
 | 📊 **Analytics & AI** | IBM SPSS Modeler, Power BI, SQL & ML Workflows | Market Basket Analysis & BI Dashboards |
-| ⚡ **Full-Stack** | Python, Flask, Node.js, PostgreSQL & Cloud Prototypes | End-to-end web & database systems |
+| ⚡ **Frontend & Web** | HTML, CSS, JavaScript, Interactive Dashboards & UI | Responsive web & data visualization projects |
 
 <br/>
 
 <div align="center">
 
-**Thanks for visiting — let's build data-driven & scalable systems.** ✨
+**Thanks for visiting — let's build clean frontend & data-driven web experiences.** ✨
 
 </div>
