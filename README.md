@@ -38,6 +38,20 @@
 
 ---
 
-### 🏆 Trophy Cabinet
+### 🏆 Trophy Cabinet & Milestones
+
+| Milestone | Achievement / Focus | Details |
+| :--- | :--- | :--- |
+| 🏆 **SIH 2026** | Team Leader — Team Alpha Gate | Smart Entry Management Portal (`SIH26202`) |
+| 🥇 **Academics** | **9.02 CGPA** | BCA (Data Science & AI), BBDU Lucknow |
+| 🚀 **Hackathons & Events** | IIT Patna Celesta Hack-a-Skill & Viksit Bharat YLD Essay Round | National & inter-college tech participation |
+| 📊 **Analytics & AI** | IBM SPSS Modeler, Power BI, SQL & ML Workflows | Market Basket Analysis & BI Dashboards |
+| ⚡ **Full-Stack** | Python, Flask, Node.js, PostgreSQL & Cloud Prototypes | End-to-end web & database systems |
+
+<br/>
 
 <div align="center">
+
+**Thanks for visiting — let's build data-driven & scalable systems.** ✨
+
+</div>
