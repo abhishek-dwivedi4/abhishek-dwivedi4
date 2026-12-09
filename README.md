@@ -38,8 +38,6 @@
 
 ---
 
-### 📈 Contribution Streak & Trophy Cabinet
+### 🏆 Trophy Cabinet
 
 <div align="center">
-
-[![GitHub Streak](https
