@@ -30,7 +30,6 @@
   
   <circle cx="120" cy="120" r="71" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-dasharray="18 10" class="ring" />
   <circle cx="120" cy="120" r="62" fill="#111827" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.5" />
-  
 
   
   <text x="220" y="64" class="name">Abhishek Dwivedi</text>
