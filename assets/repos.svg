@@ -1,0 +1,158 @@
+<svg width="900" height="790" viewBox="0 0 900 790" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="repoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="55%" stop-color="#131926" />
+      <stop offset="100%" stop-color="#1c150c" />
+    </linearGradient>
+  </defs>
+  <style>
+    .hdr { font: 700 13px 'Segoe UI', monospace; fill: #fbbf24; letter-spacing: 2px; }
+    .subHdr { font: 500 11px 'Segoe UI', sans-serif; fill: #94a3b8; }
+    .rTitle { font: 700 13px 'Segoe UI', sans-serif; fill: #ffffff; }
+    .rDesc { font: 400 11px 'Segoe UI', sans-serif; fill: #94a3b8; }
+    .rTag { font: 600 10px monospace; }
+    .c1 { animation: floatA 3.4s ease-in-out infinite; }
+    .c2 { animation: floatA 3.4s ease-in-out infinite 0.5s; }
+    .c3 { animation: floatA 3.4s ease-in-out infinite 1.0s; }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3.5px); }
+    }
+  </style>
+
+  <rect width="900" height="790" rx="18" fill="url(#repoBg)" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="28" y="34" class="hdr">📦 FRONTEND &amp; ANALYTICS REPOSITORIES (ANIMATED)</text>
+  <text x="872" y="34" text-anchor="end" class="subHdr">github.com/abhishek-dwivedi4</text>
+
+  
+  <g class="c1">
+    <rect x="28" y="54" width="270" height="106" rx="12" fill="#161b22" stroke="#f59e0b" stroke-opacity="0.6" />
+    <text x="42" y="78" class="rTitle">01. Portfolio</text>
+    <text x="42" y="98" class="rDesc">Personal developer &amp; analytics</text>
+    <text x="42" y="114" class="rDesc">portfolio web interface.</text>
+    <text x="42" y="142" class="rTag" fill="#fbbf24">● HTML • Frontend Web</text>
+  </g>
+  <g class="c2">
+    <rect x="315" y="54" width="270" height="106" rx="12" fill="#161b22" stroke="#38bdf8" stroke-opacity="0.6" />
+    <text x="329" y="78" class="rTitle">02. hospital-dashboard</text>
+    <text x="329" y="98" class="rDesc">Interactive hospital admissions</text>
+    <text x="329" y="114" class="rDesc">analytics dashboard UI.</text>
+    <text x="329" y="142" class="rTag" fill="#38bdf8">● HTML • Dashboard UI</text>
+  </g>
+  <g class="c3">
+    <rect x="602" y="54" width="270" height="106" rx="12" fill="#161b22" stroke="#a855f7" stroke-opacity="0.6" />
+    <text x="616" y="78" class="rTitle">03. superstore-sales-dashboard</text>
+    <text x="616" y="98" class="rDesc">Retail superstore sales KPIs &amp;</text>
+    <text x="616" y="114" class="rDesc">visual analytics web view.</text>
+    <text x="616" y="142" class="rTag" fill="#c084fc">● HTML • Sales Analytics</text>
+  </g>
+
+  
+  <g class="c2">
+    <rect x="28" y="174" width="270" height="106" rx="12" fill="#161b22" stroke="#22c55e" stroke-opacity="0.6" />
+    <text x="42" y="198" class="rTitle">04. smart-entry-portal-v2</text>
+    <text x="42" y="218" class="rDesc">Smart entry portal v2 web</text>
+    <text x="42" y="234" class="rDesc">interface &amp; workflows.</text>
+    <text x="42" y="262" class="rTag" fill="#4ade80">● Smart Entry • Web Portal</text>
+  </g>
+  <g class="c3">
+    <rect x="315" y="174" width="270" height="106" rx="12" fill="#161b22" stroke="#f97316" stroke-opacity="0.6" />
+    <text x="329" y="198" class="rTitle">05. apna-khet-portal</text>
+    <text x="329" y="218" class="rDesc">Weather advisory, AI crop disease</text>
+    <text x="329" y="234" class="rDesc">&amp; field problem portal.</text>
+    <text x="329" y="262" class="rTag" fill="#fb923c">● Agri Portal • AI • Web</text>
+  </g>
+  <g class="c1">
+    <rect x="602" y="174" width="270" height="106" rx="12" fill="#161b22" stroke="#ec4899" stroke-opacity="0.6" />
+    <text x="616" y="198" class="rTitle">06. CartConnect-Market-Basket</text>
+    <text x="616" y="218" class="rDesc">Market basket analysis using IBM</text>
+    <text x="616" y="234" class="rDesc">SPSS Modeler &amp; Apriori rules.</text>
+    <text x="616" y="262" class="rTag" fill="#f472b6">● IBM SPSS • Apriori</text>
+  </g>
+
+  
+  <g class="c3">
+    <rect x="28" y="294" width="270" height="106" rx="12" fill="#161b22" stroke="#38bdf8" stroke-opacity="0.6" />
+    <text x="42" y="318" class="rTitle">07. SmartEntry-Public</text>
+    <text x="42" y="338" class="rDesc">Public smart entry web interface</text>
+    <text x="42" y="354" class="rDesc">for real-time movement logs.</text>
+    <text x="42" y="382" class="rTag" fill="#38bdf8">● HTML • Smart Entry</text>
+  </g>
+  <g class="c1">
+    <rect x="315" y="294" width="270" height="106" rx="12" fill="#161b22" stroke="#f59e0b" stroke-opacity="0.6" />
+    <text x="329" y="318" class="rTitle">08. sales-analytics-dashboard</text>
+    <text x="329" y="338" class="rDesc">Interactive sales performance</text>
+    <text x="329" y="354" class="rDesc">dashboard interface.</text>
+    <text x="329" y="382" class="rTag" fill="#fbbf24">● HTML • Analytics</text>
+  </g>
+  <g class="c2">
+    <rect x="602" y="294" width="270" height="106" rx="12" fill="#161b22" stroke="#22c55e" stroke-opacity="0.6" />
+    <text x="616" y="318" class="rTitle">09. sales-analytics-dashboard-fe</text>
+    <text x="616" y="338" class="rDesc">Frontend UI for sales analytics</text>
+    <text x="616" y="354" class="rDesc">dashboard application.</text>
+    <text x="616" y="382" class="rTag" fill="#4ade80">● HTML • Frontend UI</text>
+  </g>
+
+  
+  <g class="c1">
+    <rect x="28" y="414" width="270" height="106" rx="12" fill="#161b22" stroke="#a855f7" stroke-opacity="0.6" />
+    <text x="42" y="438" class="rTitle">10. HR-Analytics-Dashboard-</text>
+    <text x="42" y="458" class="rDesc">Employee attrition, salary,</text>
+    <text x="42" y="474" class="rDesc">department KPIs &amp; charts.</text>
+    <text x="42" y="502" class="rTag" fill="#c084fc">● Excel • HR Analytics</text>
+  </g>
+  <g class="c2">
+    <rect x="315" y="414" width="270" height="106" rx="12" fill="#161b22" stroke="#f97316" stroke-opacity="0.6" />
+    <text x="329" y="438" class="rTitle">11. House-Price-Prediction</text>
+    <text x="329" y="458" class="rDesc">House price prediction analysis</text>
+    <text x="329" y="474" class="rDesc">&amp; modeling notebook.</text>
+    <text x="329" y="502" class="rTag" fill="#fb923c">● Jupyter Notebook • ML</text>
+  </g>
+  <g class="c3">
+    <rect x="602" y="414" width="270" height="106" rx="12" fill="#161b22" stroke="#ec4899" stroke-opacity="0.6" />
+    <text x="616" y="438" class="rTitle">12. Birthday_website</text>
+    <text x="616" y="458" class="rDesc">Custom interactive birthday</text>
+    <text x="616" y="474" class="rDesc">web experience.</text>
+    <text x="616" y="502" class="rTag" fill="#f472b6">● HTML • Web Design</text>
+  </g>
+
+  
+  <g class="c2">
+    <rect x="28" y="534" width="270" height="106" rx="12" fill="#161b22" stroke="#f59e0b" stroke-opacity="0.6" />
+    <text x="42" y="558" class="rTitle">13. Data-Science</text>
+    <text x="42" y="578" class="rDesc">Data science &amp; ML workflows</text>
+    <text x="42" y="594" class="rDesc">using cloud platforms.</text>
+    <text x="42" y="622" class="rTag" fill="#fbbf24">● Cloud • Data Science • ML</text>
+  </g>
+  <g class="c3">
+    <rect x="315" y="534" width="270" height="106" rx="12" fill="#161b22" stroke="#38bdf8" stroke-opacity="0.6" />
+    <text x="329" y="558" class="rTitle">14. Descriptive-Analytics-DA</text>
+    <text x="329" y="578" class="rDesc">Descriptive data analytics &amp;</text>
+    <text x="329" y="594" class="rDesc">exploratory insights.</text>
+    <text x="329" y="622" class="rTag" fill="#38bdf8">● Data Analytics • EDA</text>
+  </g>
+  <g class="c1">
+    <rect x="602" y="534" width="270" height="106" rx="12" fill="#161b22" stroke="#22c55e" stroke-opacity="0.6" />
+    <text x="616" y="558" class="rTitle">15. No_sql</text>
+    <text x="616" y="578" class="rDesc">Non-relational database &amp;</text>
+    <text x="616" y="594" class="rDesc">document data experiments.</text>
+    <text x="616" y="622" class="rTag" fill="#4ade80">● NoSQL • Database</text>
+  </g>
+
+  
+  <g class="c3">
+    <rect x="28" y="654" width="415" height="106" rx="12" fill="#161b22" stroke="#a855f7" stroke-opacity="0.6" />
+    <text x="42" y="678" class="rTitle">16. abhishek-dwivedi4</text>
+    <text x="42" y="698" class="rDesc">GitHub profile README, animated SVGs &amp;</text>
+    <text x="42" y="714" class="rDesc">frontend showcase hub.</text>
+    <text x="42" y="742" class="rTag" fill="#c084fc">● Profile README • SVG • Markdown</text>
+  </g>
+  <g class="c1">
+    <rect x="457" y="654" width="415" height="106" rx="12" fill="#161b22" stroke="#fbbf24" stroke-opacity="0.6" />
+    <text x="471" y="678" class="rTitle">⚡ Frontend &amp; Live Web Ready</text>
+    <text x="471" y="698" class="rDesc">Click repo links below in README to open</text>
+    <text x="471" y="714" class="rDesc">code or GitHub Pages live web views.</text>
+    <text x="471" y="742" class="rTag" fill="#fbbf24">● Frontend Focus • Direct Links</text>
+  </g>
+</svg>
