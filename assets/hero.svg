@@ -17,13 +17,11 @@
 
   <rect width="900" height="240" rx="18" fill="url(#bgGrad)" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5" />
 
-  
   <text x="48" y="66" class="name">Abhishek Dwivedi</text>
   <text x="48" y="98" class="role">Data Analyst &amp; Full-Stack Web Developer</text>
   <text x="48" y="126" class="sub">Python • SQL • Power BI • JS • Node.js • PostgreSQL</text>
   <text x="48" y="152" class="sub">BCA (Data Science &amp; AI) @ BBDU (CGPA 9.02) • Lucknow, India</text>
 
-  
   <g class="pulse">
     <rect x="48" y="172" width="185" height="34" rx="17" fill="#161d2b" stroke="#f59e0b" stroke-opacity="0.6" />
     <text x="140" y="194" text-anchor="middle" class="badgeText">🏆 SIH '26 Team Lead</text>
