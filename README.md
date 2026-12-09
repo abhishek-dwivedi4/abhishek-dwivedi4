@@ -16,7 +16,7 @@
 
 ---
 
-### 🛠️ Colorful Tech Stack
+### 🛠️ Tech Stack
 
 <div align="center">
 
@@ -42,10 +42,4 @@
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=abhishek-dwivedi4&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-<br/>
-
-<img src="./assets/trophies.svg" width="100%" alt="Trophy Cabinet"/>
-
-</div>
+[![GitHub Streak](https
