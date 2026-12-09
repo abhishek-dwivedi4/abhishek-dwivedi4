@@ -1,0 +1,41 @@
+<svg width="900" height="230" viewBox="0 0 900 230" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .sec { font: 700 13px 'Segoe UI', monospace; fill: #fbbf24; letter-spacing: 2px; }
+    .tTitle { font: 700 12px 'Segoe UI', sans-serif; fill: #f8fafc; }
+    .tSub { font: 500 10px 'Segoe UI', sans-serif; fill: #94a3b8; }
+    .float { animation: floatCard 3s ease-in-out infinite; }
+    @keyframes floatCard { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+  </style>
+
+  <rect width="900" height="230" rx="18" fill="#0d1117" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="30" y="34" class="sec">🏆 TROPHY CABINET &amp; MILESTONES</text>
+
+  <g class="float">
+    <rect x="28" y="52" width="160" height="120" rx="12" fill="#161b22" stroke="#f59e0b" stroke-opacity="0.55" />
+    <text x="108" y="96" text-anchor="middle" font-size="34">🏆</text>
+    <text x="108" y="128" text-anchor="middle" class="tTitle">SIH 2026 Lead</text>
+    <text x="108" y="146" text-anchor="middle" class="tSub">Team Alpha Gate</text>
+
+    <rect x="200" y="52" width="160" height="120" rx="12" fill="#161b22" stroke="#38bdf8" stroke-opacity="0.55" />
+    <text x="280" y="96" text-anchor="middle" font-size="34">🥇</text>
+    <text x="280" y="128" text-anchor="middle" class="tTitle">9.02 CGPA</text>
+    <text x="280" y="146" text-anchor="middle" class="tSub">BCA DS &amp; AI Topper</text>
+
+    <rect x="372" y="52" width="160" height="120" rx="12" fill="#161b22" stroke="#a855f7" stroke-opacity="0.55" />
+    <text x="452" y="96" text-anchor="middle" font-size="34">🚀</text>
+    <text x="452" y="128" text-anchor="middle" class="tTitle">IIT Patna</text>
+    <text x="452" y="146" text-anchor="middle" class="tSub">Celesta Hack-a-Skill</text>
+
+    <rect x="544" y="52" width="160" height="120" rx="12" fill="#161b22" stroke="#22c55e" stroke-opacity="0.55" />
+    <text x="624" y="96" text-anchor="middle" font-size="34">📊</text>
+    <text x="624" y="128" text-anchor="middle" class="tTitle">Data &amp; AI</text>
+    <text x="624" y="146" text-anchor="middle" class="tSub">IBM SPSS &amp; Power BI</text>
+
+    <rect x="716" y="52" width="156" height="120" rx="12" fill="#161b22" stroke="#f97316" stroke-opacity="0.55" />
+    <text x="794" y="96" text-anchor="middle" font-size="34">⚡</text>
+    <text x="794" y="128" text-anchor="middle" class="tTitle">Full-Stack</text>
+    <text x="794" y="146" text-anchor="middle" class="tSub">Flask, Node &amp; Postgres</text>
+  </g>
+
+  <text x="450" y="205" text-anchor="middle" font-family="monospace" font-size="13" fill="#fbbf24">Thanks for stopping by — let's build something that scales. ✨</text>
+</svg>
