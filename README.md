@@ -30,16 +30,11 @@
 
 | Project | Highlights | Tech |
 | :--- | :--- | :--- |
-| **[Portfolio](https://github.com/abhishek-dwivedi4/Portfolio)** | Personal developer & analytics portfolio web interface | `HTML` `CSS` `JS` |
-| **[hospital-dashboard](https://github.com/abhishek-dwivedi4/hospital-dashboard)** | Interactive hospital admissions & healthcare analytics UI | `HTML` `Dashboard UI` |
-| **[superstore-sales-dashboard](https://github.com/abhishek-dwivedi4/superstore-sales-dashboard)** | Retail superstore sales KPIs & visual analytics view | `HTML` `Analytics` |
-| **[smart-entry-portal-v2](https://github.com/abhishek-dwivedi4/smart-entry-portal-v2)** | Digital hostel entry/exit, QR outpass & security portal | `Smart Entry` `Web` |
-| **[apna-khet-portal](https://github.com/abhishek-dwivedi4/apna-khet-portal)** | Weather advisory, AI crop disease detection & agri portal | `TensorFlow.js` `Web` |
-| **[CartConnect](https://github.com/abhishek-dwivedi4/CartConnect-Market-Basket-Analysis)** | Market Basket Analysis using Apriori rules on retail data | `IBM SPSS` `Data Mining` |
-| **[SmartEntry-Public](https://github.com/abhishek-dwivedi4/SmartEntry-Public)** | Real-time student movement tracking web application | `HTML` `Bootstrap` `JS` |
-| **[sales-analytics-dashboard](https://github.com/abhishek-dwivedi4/sales-analytics-dashboard)** | Interactive revenue & product performance dashboard | `HTML` `Analytics` |
-| **[HR-Analytics-Dashboard-](https://github.com/abhishek-dwivedi4/HR-Analytics-Dashboard-)** | Employee attrition, salary & department KPI analytics | `Excel` `HR Analytics` |
-| **[House-Price-Prediction](https://github.com/abhishek-dwivedi4/House-Price-Prediction)** | Predictive modeling & regression analysis notebook | `Python` `ML` |
+| **[Smart Entry (NEXA-GUARD)](https://github.com/abhishek-dwivedi4?tab=repositories)** | Hostel entry/exit, outpass, QR gate verification & warden dashboard | `Python` `Flask` `PostgreSQL` |
+| **[Apna Khet](https://github.com/abhishek-dwivedi4?tab=repositories)** | Crop disease detection, weather alerts & farmer marketplace | `TensorFlow.js` `JS` `Web` |
+| **[CartConnect](https://github.com/abhishek-dwivedi4?tab=repositories)** | Market Basket Analysis using Apriori on 38K+ grocery rows | `IBM SPSS` `Data Mining` |
+| **[Sales & HR Dashboards](https://github.com/abhishek-dwivedi4?tab=repositories)** | Interactive KPI, attrition & revenue analytics dashboards | `Power BI` `Excel` `SQL` |
+| **[SevaConnect](https://github.com/abhishek-dwivedi4?tab=repositories)** | Multi-role local service marketplace (Customer, Worker, Admin) | `Apps Script` `HTML/JS` |
 
 ---
 
@@ -47,4 +42,16 @@
 
 | Milestone | Achievement / Focus | Details |
 | :--- | :--- | :--- |
-| 🏆 **SIH 2026** | Team Leader
+| 🏆 **SIH 2026** | Team Leader — Team Alpha Gate | Smart Entry Management Portal (`SIH26202`) |
+| 🥇 **Academics** | **9.02 CGPA** | BCA (Data Science & AI), BBDU Lucknow |
+| 🚀 **Hackathons & Events** | IIT Patna Celesta Hack-a-Skill & Viksit Bharat YLD Essay Round | National & inter-college tech participation |
+| 📊 **Analytics & AI** | IBM SPSS Modeler, Power BI, SQL & ML Workflows | Market Basket Analysis & BI Dashboards |
+| ⚡ **Full-Stack** | Python, Flask, Node.js, PostgreSQL & Cloud Prototypes | End-to-end web & database systems |
+
+<br/>
+
+<div align="center">
+
+**Thanks for visiting — let's build data-driven & scalable systems.** ✨
+
+</div>
