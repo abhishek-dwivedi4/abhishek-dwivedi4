@@ -1,0 +1,51 @@
+<svg width="900" height="290" viewBox="0 0 900 290" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .hdr { font: 700 14px 'Segoe UI', sans-serif; fill: #f8fafc; }
+    .sub { font: 500 11px 'Segoe UI', sans-serif; fill: #4ade80; }
+    .q { font: 600 13px 'Segoe UI', sans-serif; fill: #e2e8f0; }
+    .a { font: 600 13px 'Segoe UI', sans-serif; fill: #0f172a; }
+    .m1 { opacity: 0; animation: pop 8s infinite 0.3s; }
+    .m2 { opacity: 0; animation: pop 8s infinite 1.2s; }
+    .m3 { opacity: 0; animation: pop 8s infinite 2.2s; }
+    .m4 { opacity: 0; animation: pop 8s infinite 3.2s; }
+    @keyframes pop {
+      0% { opacity: 0; transform: translateY(6px); }
+      10%, 90% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; }
+    }
+  </style>
+
+  <rect width="900" height="290" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="48" rx="17" fill="#161b22" />
+  <circle cx="30" cy="25" r="7" fill="#22c55e" />
+  <text x="48" y="23" class="hdr">Abhishek Dwivedi</text>
+  <text x="48" y="38" class="sub">● online — usually replies with clean code &amp; SQL</text>
+
+  <g class="m1">
+    <rect x="25" y="65" width="180" height="36" rx="14" fill="#1f2937" />
+    <text x="42" y="88" class="q">Hey! Quick intro?</text>
+    <rect x="430" y="65" width="445" height="36" rx="14" fill="#f59e0b" />
+    <text x="448" y="88" class="a">Hi! I'm Abhishek — BCA (DS &amp; AI) builder from Lucknow.</text>
+  </g>
+
+  <g class="m2">
+    <rect x="25" y="115" width="195" height="36" rx="14" fill="#1f2937" />
+    <text x="42" y="138" class="q">What do you build?</text>
+    <rect x="360" y="115" width="515" height="36" rx="14" fill="#fbbf24" />
+    <text x="378" y="138" class="a">Analytics dashboards, ML classifiers &amp; full-stack portals (NEXA-GUARD).</text>
+  </g>
+
+  <g class="m3">
+    <rect x="25" y="165" width="215" height="36" rx="14" fill="#1f2937" />
+    <text x="42" y="188" class="q">Tech you reach for?</text>
+    <rect x="415" y="165" width="460" height="36" rx="14" fill="#f97316" />
+    <text x="433" y="188" class="a">Python, SQL, Power BI, Flask, Node.js, PostgreSQL &amp; TensorFlow.</text>
+  </g>
+
+  <g class="m4">
+    <rect x="25" y="215" width="185" height="36" rx="14" fill="#1f2937" />
+    <text x="42" y="238" class="q">Next right now?</text>
+    <rect x="375" y="215" width="500" height="36" rx="14" fill="#38bdf8" />
+    <text x="393" y="238" class="a">Open for Data Analyst &amp; Full-Stack internships / roles in 2026–27.</text>
+  </g>
+</svg>
