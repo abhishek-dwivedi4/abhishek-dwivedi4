@@ -5,47 +5,33 @@
       <stop offset="55%" stop-color="#141a26" />
       <stop offset="100%" stop-color="#1e160d" />
     </linearGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f59e0b" />
-      <stop offset="50%" stop-color="#fde047" />
-      <stop offset="100%" stop-color="#f97316" />
-    </linearGradient>
-    <clipPath id="avatarClip">
-      <circle cx="120" cy="120" r="62" />
-    </clipPath>
     <style>
-      .ring { transform-origin: 120px 120px; animation: spinRing 12s linear infinite; }
-      @keyframes spinRing { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      .name { font: 800 32px 'Segoe UI', sans-serif; fill: #ffffff; }
-      .role { font: 700 15px 'Segoe UI', monospace; fill: #fbbf24; }
-      .sub { font: 500 13px 'Segoe UI', sans-serif; fill: #cbd5e1; }
-      .badgeText { font: 700 11px monospace; fill: #fbbf24; }
+      .name { font: 800 34px 'Segoe UI', sans-serif; fill: #ffffff; }
+      .role { font: 700 16px 'Segoe UI', monospace; fill: #fbbf24; }
+      .sub { font: 500 14px 'Segoe UI', sans-serif; fill: #cbd5e1; }
+      .badgeText { font: 700 12px monospace; fill: #fbbf24; }
       .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
-      @keyframes pulseGlow { 0%, 100% { opacity: 0.8; } 50% { opacity: 1; } }
+      @keyframes pulseGlow { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
     </style>
   </defs>
 
   <rect width="900" height="240" rx="18" fill="url(#bgGrad)" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5" />
 
   
-  <circle cx="120" cy="120" r="71" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-dasharray="18 10" class="ring" />
-  <circle cx="120" cy="120" r="62" fill="#111827" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.5" />
-
-  
-  <text x="220" y="64" class="name">Abhishek Dwivedi</text>
-  <text x="220" y="94" class="role">Data Analyst &amp; Full-Stack Web Developer</text>
-  <text x="220" y="122" class="sub">Python • SQL • Power BI • JS • Node.js • PostgreSQL</text>
-  <text x="220" y="148" class="sub">BCA (Data Science &amp; AI) @ BBDU (CGPA 9.02) • Lucknow, India</text>
+  <text x="48" y="66" class="name">Abhishek Dwivedi</text>
+  <text x="48" y="98" class="role">Data Analyst &amp; Full-Stack Web Developer</text>
+  <text x="48" y="126" class="sub">Python • SQL • Power BI • JS • Node.js • PostgreSQL</text>
+  <text x="48" y="152" class="sub">BCA (Data Science &amp; AI) @ BBDU (CGPA 9.02) • Lucknow, India</text>
 
   
   <g class="pulse">
-    <rect x="220" y="168" width="165" height="32" rx="16" fill="#161d2b" stroke="#f59e0b" stroke-opacity="0.6" />
-    <text x="302" y="188" text-anchor="middle" class="badgeText">🏆 SIH '26 Team Lead</text>
+    <rect x="48" y="172" width="185" height="34" rx="17" fill="#161d2b" stroke="#f59e0b" stroke-opacity="0.6" />
+    <text x="140" y="194" text-anchor="middle" class="badgeText">🏆 SIH '26 Team Lead</text>
 
-    <rect x="398" y="168" width="195" height="32" rx="16" fill="#161d2b" stroke="#38bdf8" stroke-opacity="0.6" />
-    <text x="495" y="188" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#38bdf8">🚀 NEXA-GUARD &amp; Apna Khet</text>
+    <rect x="247" y="172" width="225" height="34" rx="17" fill="#161d2b" stroke="#38bdf8" stroke-opacity="0.6" />
+    <text x="359" y="194" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#38bdf8">🚀 NEXA-GUARD &amp; Apna Khet</text>
 
-    <rect x="606" y="168" width="185" height="32" rx="16" fill="#161d2b" stroke="#22c55e" stroke-opacity="0.6" />
-    <text x="698" y="188" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#4ade80">● Open to Roles &amp; Internships</text>
+    <rect x="486" y="172" width="225" height="34" rx="17" fill="#161d2b" stroke="#22c55e" stroke-opacity="0.6" />
+    <text x="598" y="194" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#4ade80">● Open to Roles &amp; Internships</text>
   </g>
 </svg>
