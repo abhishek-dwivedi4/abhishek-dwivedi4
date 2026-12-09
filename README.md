@@ -1,16 +1,52 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**abhishek-dwivedi4/abhishek-dwivedi4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Abhishek Dwivedi 👋
 
-Here are some ideas to get you started:
+**Data Analyst & Full-Stack Web Developer | Python • SQL • Power BI • JS • Node.js | BCA (Data Science & AI) | Building Analytics Dashboards & Web Apps**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-dwivedi-a099b92b5/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek-dwivedi4?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhidwi8858826519@gmail.com)
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+- 🎓 Pursuing **BCA in Data Science & AI** at **Babu Banarasi Das University (BBDU), Lucknow** (CGPA: **9.02**)
+- 📊 Focused on **Data Analytics, Machine Learning, and Full-Stack Web Applications**
+- 🏆 Team Leader for **Alpha Gate** (Smart India Hackathon 2026 Internal Round) & participant at **Celesta IIT Patna**
+- 🌱 Currently building scalable backend systems with **Python, Flask, SQLAlchemy, and PostgreSQL**
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Python, SQL, JavaScript, PHP, HTML5, CSS3, Java |
+| **Data Science & BI** | Pandas, NumPy, Scikit-learn, TensorFlow, Power BI, IBM SPSS Modeler, Excel |
+| **Web & Backend** | Flask, Node.js, REST APIs, Google Apps Script |
+| **Databases** | PostgreSQL, MySQL, SQLite, Firebase / Firestore |
+| **Tools & Deployment** | Git, GitHub, VS Code, Android Studio, Linux, Vercel, Netlify, PythonAnywhere |
+
+---
+
+### 🚀 Featured Projects
+
+- **[Smart Entry Management Portal (NEXA-GUARD)](https://github.com/abhishek-dwivedi4?tab=repositories)** — Digital hostel entry, exit, outpass, and safety management system with QR gate verification, warden approvals, and analytics (migrating to Python, SQLAlchemy & PostgreSQL).
+- **[Apna Khet](https://github.com/abhishek-dwivedi4?tab=repositories)** — Smart agriculture web portal featuring TensorFlow.js crop disease detection, farmer/admin dashboards, weather alerts, and an equipment marketplace.
+- **[CartConnect](https://github.com/abhishek-dwivedi4?tab=repositories)** — Market Basket Analysis project applying the Apriori algorithm in IBM SPSS Modeler on 38,000+ grocery transactions.
+- **[Sales Analytics Dashboard](https://github.com/abhishek-dwivedi4?tab=repositories)** — Full-stack interactive sales insights dashboard built with Python, Flask, and SQLite.
+- **[SevaConnect](https://github.com/abhishek-dwivedi4?tab=repositories)** — Multi-role local service marketplace with customer, worker, and admin workflows powered by Google Apps Script & Sheets.
+
+---
+
+### 📈 GitHub Activity
+
+<div align="center">
+
+![Abhishek's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhishek-dwivedi4&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-dwivedi4&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
