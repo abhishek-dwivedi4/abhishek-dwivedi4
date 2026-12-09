@@ -41,12 +41,12 @@
 - **[SevaConnect](https://github.com/abhishek-dwivedi4?tab=repositories)** — Multi-role local service marketplace with customer, worker, and admin workflows powered by Google Apps Script & Sheets.
 
 ---
-
-### 📈 GitHub Activity
+ ### 📈 GitHub Activity
 
 <div align="center">
 
-![Abhishek's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhishek-dwivedi4&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-dwivedi4&layout=compact&theme=tokyonight&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=abhishek-dwivedi4&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+[![Abhishek's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhishek-dwivedi4&theme=tokyo-night&hide_border=true)](https://github.com/abhishek-dwivedi4)
 
 </div>
