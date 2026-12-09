@@ -47,10 +47,6 @@
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=abhishek-dwivedi4&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-[![Abhishek's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhishek-dwivedi4&theme=tokyo-night&hide_border=true)](https://github.com/abhishek-dwivedi4)
-
-[![Abhishek's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhishek-dwivedi4&theme=tokyo-night&hide_border=true)](https://github.com/abhishek-dwivedi4)
-
 </div>
 
  
